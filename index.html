@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Новогодняя открытка ❤️</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: radial-gradient(circle at top, #244d80, #08152e 75%);
+  color: white;
+  font-family: 'Georgia', serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 35px 15px;
+}
+
+.snow {
+  position: fixed;
+  top: -10px;
+  color: white;
+  animation: snowfall linear infinite;
+  pointer-events: none;
+  z-index: 1;
+  text-shadow: 0 0 10px white;
+}
+
+@keyframes snowfall {
+  to { transform: translateY(110vh) rotate(360deg); }
+}
+
+.card {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 650px;
+  padding: 45px 25px;
+  text-align: center;
+  border: 2px solid rgba(255,215,130,.7);
+  border-radius: 28px;
+  background: linear-gradient(145deg,
+    rgba(255,255,255,.12),
+    rgba(255,255,255,.035));
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 40px rgba(255,195,80,.18),
+              inset 0 0 30px rgba(255,255,255,.05);
+  animation: appear 1.5s ease;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(35px) scale(.95); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.top {
+  color: #ffd98a;
+  letter-spacing: 5px;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin-top: 20px;
+  font-size: clamp(35px, 8vw, 55px);
+  color: #ffe4a6;
+  text-shadow: 0 0 20px #ffc85c;
+  animation: glow 3s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px #ffc85c; }
+  to { text-shadow: 0 0 30px #ffdf91, 0 0 50px #ffb52b; }
+}
+
+.tree {
+  font-size: 95px;
+  margin: 20px 0;
+  animation: swing 3s ease-in-out infinite;
+  filter: drop-shadow(0 0 15px #ffd46c);
+}
+
+@keyframes swing {
+  0%,100% { transform: rotate(-4deg); }
+  50% { transform: rotate(4deg); }
+}
+
+.message {
+  font-size: 27px;
+  line-height: 1.6;
+  color: #fff4df;
+  margin: 15px auto;
+}
+
+.heart {
+  display: inline-block;
+  color: #ff718c;
+  font-size: 30px;
+  animation: heartbeat 1s infinite;
+}
+
+@keyframes heartbeat {
+  50% { transform: scale(1.3); }
+}
+
+.name {
+  color: #ffd98a;
+  font-size: 23px;
+  margin-top: 20px;
+  font-style: italic;
+}
+
+.divider {
+  width: 75%;
+  height: 1px;
+  margin: 30px auto;
+  background: linear-gradient(90deg, transparent, #ffda91, transparent);
+}
+
+.academy {
+  color: #ffe3a9;
+  font-size: 25px;
+  letter-spacing: 2px;
+  font-weight: bold;
+  text-shadow: 0 0 15px #ffc65c;
+}
+
+.academy-text {
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.8;
+  color: #e2eaf8;
+  margin-top: 15px;
+}
+
+.footer {
+  margin-top: 30px;
+  color: #ffd98a;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+button {
+  margin-top: 25px;
+  border: 1px solid #ffdb9a;
+  background: linear-gradient(90deg, #b77929, #f7d58a);
+  color: #17223a;
+  padding: 13px 25px;
+  border-radius: 30px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 25px #ffdc91;
+}
+
+.sparkle {
+  position: absolute;
+  color: #ffe5a5;
+  animation: twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle {
+  from { opacity: .2; transform: scale(.7); }
+  to { opacity: 1; transform: scale(1.3); }
+}
+
+</style>
+</head>
+<body>
+
+<div id="snow"></div>
+
+<div class="card">
+  <div class="sparkle" style="top:25px;left:30px">✦</div>
+  <div class="sparkle" style="top:80px;right:35px">✧</div>
+  <div class="sparkle" style="bottom:100px;left:40px">✧</div>
+  <div class="sparkle" style="bottom:35px;right:40px">✦</div>
+
+  <div class="top">✨ С Новым 2027 годом ✨</div>
+
+  <h1>С Новым годом!</h1>
+
+  <div class="tree">🎄</div>
+
+  <div class="message">
+    Мамочка и папочка!<br>
+    Я вас очень-очень люблю!<br>
+    Желаю вам счастья,<br>
+    здоровья и улыбок! ❤️
+  </div>
+
+  <div class="heart">♥</div>
+
+  <div class="name">
+    Ваш маленький Даниал ❤️
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="academy">NEIRON ACADEMY</div>
+
+  <div class="academy-text">
+    Дорогие родители!<br>
+    Мы тоже от всей души желаем вашей семье
+    счастья, любви, здоровья и исполнения
+    самых заветных желаний!<br>
+    Пусть Новый год принесёт много радости
+    и волшебных моментов! ✨
+  </div>
+
+  <div class="footer">
+    С ТЕПЛОМ И ЗАБОТОЙ • NEIRON ACADEMY
+  </div>
+
+  <button onclick="celebrate()">🎁 Волшебное поздравление</button>
+</div>
+
+<script>
+const snow = document.getElementById('snow');
+
+for (let i = 0; i < 90; i++) {
+  const flake = document.createElement('div');
+  flake.className = 'snow';
+  flake.textContent = Math.random() > .5 ? '❄' : '✦';
+  flake.style.left = Math.random() * 100 + 'vw';
+  flake.style.fontSize = (8 + Math.random() * 15) + 'px';
+  flake.style.opacity = .3 + Math.random() * .7;
+  flake.style.animationDuration = (5 + Math.random() * 10) + 's';
+  flake.style.animationDelay = (-Math.random() * 10) + 's';
+  snow.appendChild(flake);
+}
+
+function celebrate() {
+  for (let i = 0; i < 45; i++) {
+    const star = document.createElement('div');
+    star.textContent = ['✨','❤️','🎄','⭐','❄️'][Math.floor(Math.random()*5)];
+    star.style.position = 'fixed';
+    star.style.left = Math.random()*100+'vw';
+    star.style.top = '-30px';
+    star.style.fontSize = '25px';
+    star.style.zIndex = '10';
+    star.style.pointerEvents = 'none';
+    document.body.appendChild(star);
+
+    const duration = 2000 + Math.random()*2000;
+    star.animate([
+      { transform: 'translateY(0) rotate(0deg)', opacity: 1 },
+      { transform: `translateY(110vh) rotate(720deg)`, opacity: 0 }
+    ], { duration, easing: 'ease-in' });
+
+    setTimeout(() => star.remove(), duration);
+  }
+}
+</script>
+
+</body>
+</html>
